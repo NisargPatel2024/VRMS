@@ -199,7 +199,7 @@ App runs at: `http://localhost:3000`
 
 ```env
 DB_USER=vrms_user
-DB_PASSWORD=VrmsPass123!
+DB_PASSWORD=your_password
 DB_CONNECT_STRING=localhost:1521/XEPDB1
 PORT=5000
 JWT_SECRET=vrms_super_secret_jwt_key_2024
